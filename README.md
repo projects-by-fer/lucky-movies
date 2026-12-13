@@ -2,7 +2,7 @@
 
 Una página web interactiva tipo máquina tragamonedas diseñada para ayudarte a elegir qué película ver cuando no sabes qué poner. Al jalar la palanca, el sistema elige al azar un género y una película de una cartelera conectada en tiempo real.
 
-* Acceder a la pagina: https://projects-by-fer.github.io/lucky-movies/
+Acceder a la pagina: https://projects-by-fer.github.io/lucky-movies/
 ---
 
 ## ¿Qué hace este proyecto?
@@ -35,7 +35,4 @@ Una página web interactiva tipo máquina tragamonedas diseñada para ayudarte a
 * `main.js` — Lógica principal, conexión con Google Sheets, dibujo del ticket descargable y envío de recomendaciones.
 * *(Código de Apps Script)* — Script alojado en Google que recibe los datos del formulario (`doPost`) y los guarda en la hoja de cálculo.
 ---
-
-## 👩‍💻 Autoría y Contacto
-
 * **Desarrollado por:** Fernanda F Ibarra
