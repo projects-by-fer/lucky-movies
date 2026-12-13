@@ -2,7 +2,7 @@
 
 Una página web interactiva tipo máquina tragamonedas diseñada para ayudarte a elegir qué película ver cuando no sabes qué poner. Al jalar la palanca, el sistema elige al azar un género y una película de una cartelera conectada en tiempo real.
 
-* **Acceder a la pagina: https://projects-by-fer.github.io/lucky-movies/
+* Acceder a la pagina: https://projects-by-fer.github.io/lucky-movies/
 ---
 
 ## ¿Qué hace este proyecto?
