@@ -193,7 +193,6 @@ function showMovie(movie, genre) {
 		poster.classList.remove("has-image");
 		posterImage.hidden = true;
 	};
-	posterImage.crossOrigin = "anonymous";
 	posterImage.src = movie.poster;
 	resultCard.hidden = false;
 	slotStatus.textContent = "La suerte eligió tu próxima función.";
@@ -392,7 +391,17 @@ async function saveFunction() {
 				const posterResponse = await fetch(movie.poster, { mode: "cors", cache: "no-store" });
 				if (posterResponse.ok) posterBitmap = await createImageBitmap(await posterResponse.blob());
 			} catch {
-				posterBitmap = null;
+				try {
+					posterBitmap = await new Promise((resolve, reject) => {
+						const img = new Image();
+						img.crossOrigin = "anonymous";
+						img.onload = () => resolve(img);
+						img.onerror = reject;
+						img.src = `${movie.poster}?t=${Date.now()}`;
+					});
+				} catch {
+					posterBitmap = null;
+				}
 			}
 		}
 		const canvas = drawMovieCard(movie, currentGenre, posterBitmap);
