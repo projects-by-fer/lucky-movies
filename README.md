@@ -35,5 +35,5 @@ Una página web interactiva tipo máquina tragamonedas diseñada para ayudarte a
 * `main.js` — Lógica principal, conexión con la API de TMDb, dibujo del ticket descargable y envío de recomendaciones.
 * `guardar-recomendacion.gs` — Script alojado en Google Apps Script que recibe los datos del formulario (`doPost`) y los guarda en la hoja de cálculo.
 ---
-* **Desarrollado por:** Fernanda F Ibarra
+* **Desarrollado por:** Fernanda Ibarra
 
